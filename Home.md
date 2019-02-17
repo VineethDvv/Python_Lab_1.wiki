@@ -7,7 +7,7 @@
 
 1.   Write a program that computes the net amount of a bank account based a transaction log from console input. The transaction log format is shown as following:
 
-### **Objective** : The objective of the first question is to give end user different options like deposit, withdraw and calculate the total balance present by calculating the deposits and withdraw transactions.
+**Objective** : The objective of the first question is to give end user different options like deposit, withdraw and calculate the total balance present by calculating the deposits and withdraw transactions.
 
 **Approach** : This is done by using the loop with if else ladder in python, using the loop the user can select the withdraw and deposit the money multiple times. The user can select any one of the given options(deposit, withdraw, show balance) by pressing the required key using the if else ladder conditions. 
 
